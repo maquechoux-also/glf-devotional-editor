@@ -6,7 +6,7 @@ result into Elexio's code view. No dependencies and no build step.
 
 ## Deploy
 - GitHub Pages serves `main` from the repo root: https://maquechoux-also.github.io/glf-devotional-editor/
-- **A merge to main is a live deploy. Ask before every merge.** Use `/ship`.
+- **A merge to main is a live deploy. Ask before every merge.** Use `/ship-email`.
 - Never commit or push to `main`. Pull, work on a branch, and land it by pull request. The description says what changed, by tab.
 - Adam (`quibitai`) also works here. Before merging, check the PR page for conflicts and for other open PRs touching the same files; resolve conflicts on the branch, never by overwriting.
 - Pushing a branch and opening a PR needs no ask and deploys nothing. Branches are public, like everything else in this repo.
